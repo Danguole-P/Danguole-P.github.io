@@ -629,3 +629,254 @@ main li a:hover
   font-weight: 700;
   color: var(--green-light);
 }
+
+.about img 
+{
+  border: 1px solid var(--green-dim);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.skill-module 
+{
+  padding: 80px 0;
+}
+
+.skill-module .module-card 
+{
+  height: 100%;
+  background: var(--panel);
+  border: 1px solid var(--green-dim);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  padding: 25px;
+}
+
+.skill-module .player-card 
+{
+  text-align: center;
+}
+
+.skill-module .player-avatar 
+{
+  margin-bottom: 15px;
+}
+
+.skill-module .player-rank 
+{
+  font-family: var(--heading-font);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--green-light);
+}
+
+.skill-module .player-level 
+{
+  color: var(--accent-color);
+}
+
+.skill-module .xp-total 
+{
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--green-light);
+  margin-bottom: 10px;
+}
+
+.skill-module .xp-bar 
+{
+  height: 16px;
+  background: var(--bg);
+  border: 1px solid var(--green-dim);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-module .xp-bar-fill 
+{
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--green-dim), var(--accent-color));
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.skill-module .xp-progress-text 
+{
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+.skill-module .stat-grid 
+{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.skill-module .stat-tile 
+{
+  text-align: center;
+  padding: 14px 8px;
+  background: var(--bg);
+  border: 1px solid var(--green-dim);
+  border-radius: 10px;
+}
+
+.skill-module .stat-value 
+{
+  font-family: var(--heading-font);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--green-light);
+}
+
+.skill-module .stat-label 
+{
+  font-size: 0.85rem;
+}
+
+.kanban-column 
+{
+  height: 100%;
+  background: var(--panel);
+  border: 1px solid var(--green-dim);
+  border-top: 4px solid var(--accent-color);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.kanban-column h3 
+{
+  font-size: 1.3rem;
+}
+
+.kanban-count 
+{
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  font-size: 0.85rem;
+}
+
+.skill-card 
+{
+  background: var(--bg);
+  border: 1px solid var(--green-dim);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.skill-name 
+{
+  font-weight: 700;
+  color: var(--green-light);
+  margin-bottom: 6px;
+}
+
+.xp-badge 
+{
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.skill-select 
+{
+  display: block;
+  width: 100%;
+  background: var(--panel);
+  color: var(--default-color);
+  border: 1px solid var(--green-dim);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.kanban-empty 
+{
+  margin: 0;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.achievement 
+{
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.achievement i 
+{
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.achievement-name 
+{
+  font-family: var(--heading-font);
+  font-weight: 700;
+  color: var(--green-light);
+}
+
+.achievement.locked 
+{
+  background: var(--panel);
+  border: 2px dashed var(--green-dim);
+  opacity: 0.6;
+}
+
+.achievement.unlocked 
+{
+  background: #123524;
+  border: 2px solid #f5c542;
+  box-shadow: 0 0 14px rgba(245, 197, 66, 0.35);
+}
+
+.achievement.unlocked i 
+{
+  color: #f5c542;
+}
+
+.contact .contact-form .col-md-4 
+{
+  display: flex;
+  flex-direction: column;
+}
+
+.contact .contact-form .col-md-4 label 
+{
+  flex-grow: 1;
+}
+
+.contact .contact-form input[type="number"] 
+{
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.contact .contact-form input[type="number"]::-webkit-outer-spin-button,
+.contact .contact-form input[type="number"]::-webkit-inner-spin-button 
+{
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.contact .contact-form .form-actions button 
+{
+  min-width: 150px;
+  font-size: 1rem;
+  line-height: 1.5;
+}

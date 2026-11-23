@@ -1,17 +1,7 @@
-/**
-* Template Name: Personal
-* Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-* Updated: Mar 05 2025 with Bootstrap v5.3.3
-* Author: BootstrapMade.com
-* License: https://bootstrapmade.com/license/
-*/
-
-(function() {
+(function() 
+{
   "use strict";
 
-  /**
-   * Apply .scrolled class to the body as the page is scrolled down
-   */
   function toggleScrolled() {
     const selectBody = document.querySelector('body');
     const selectHeader = document.querySelector('#header');
@@ -22,9 +12,6 @@
   document.addEventListener('scroll', toggleScrolled);
   window.addEventListener('load', toggleScrolled);
 
-  /**
-   * Mobile nav toggle
-   */
   const mobileNavToggleBtn = document.querySelector('.mobile-nav-toggle');
 
   function mobileNavToogle() {
@@ -36,9 +23,6 @@
     mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
   }
 
-  /**
-   * Hide mobile nav on same-page/hash links
-   */
   document.querySelectorAll('#navmenu a').forEach(navmenu => {
     navmenu.addEventListener('click', () => {
       if (document.querySelector('.mobile-nav-active')) {
@@ -48,9 +32,6 @@
 
   });
 
-  /**
-   * Toggle mobile nav dropdowns
-   */
   document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
     navmenu.addEventListener('click', function(e) {
       e.preventDefault();
@@ -60,9 +41,6 @@
     });
   });
 
-  /**
-   * Preloader
-   */
   const preloader = document.querySelector('#preloader');
   if (preloader) {
     window.addEventListener('load', () => {
@@ -70,19 +48,20 @@
     });
   }
 
-  /**
-   * Scroll top button
-   */
   let scrollTop = document.querySelector('.scroll-top');
 
-  function toggleScrollTop() {
-    if (scrollTop) {
+  function toggleScrollTop() 
+  {
+    if (scrollTop) 
+    {
       window.scrollY > 100 ? scrollTop.classList.add('active') : scrollTop.classList.remove('active');
     }
   }
-  scrollTop.addEventListener('click', (e) => {
+  scrollTop.addEventListener('click', (e) => 
+  {
     e.preventDefault();
-    window.scrollTo({
+    window.scrollTo(
+    {
       top: 0,
       behavior: 'smooth'
     });
@@ -91,11 +70,10 @@
   window.addEventListener('load', toggleScrollTop);
   document.addEventListener('scroll', toggleScrollTop);
 
-  /**
-   * Animation on scroll function and init
-   */
-  function aosInit() {
-    AOS.init({
+  function aosInit() 
+  {
+    AOS.init(
+    {
       duration: 600,
       easing: 'ease-in-out',
       once: true,
@@ -104,14 +82,13 @@
   }
   window.addEventListener('load', aosInit);
 
-  /**
-   * Init typed.js
-   */
   const selectTyped = document.querySelector('.typed');
-  if (selectTyped) {
+  if (selectTyped) 
+  {
     let typed_strings = selectTyped.getAttribute('data-typed-items');
     typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
+    new Typed('.typed', 
+    {
       strings: typed_strings,
       loop: true,
       typeSpeed: 100,
@@ -120,32 +97,28 @@
     });
   }
 
-  /**
-   * Initiate Pure Counter
-   */
   new PureCounter();
 
-  /**
-   * Animate the skills items on reveal
-   */
   let skillsAnimation = document.querySelectorAll('.skills-animation');
-  skillsAnimation.forEach((item) => {
-    new Waypoint({
+  skillsAnimation.forEach((item) => 
+  {
+    new Waypoint(
+    {
       element: item,
       offset: '80%',
-      handler: function(direction) {
+      handler: function(direction) 
+      {
         let progress = item.querySelectorAll('.progress .progress-bar');
-        progress.forEach(el => {
+        progress.forEach(el => 
+        {
           el.style.width = el.getAttribute('aria-valuenow') + '%';
         });
       }
     });
   });
 
-  /**
-   * Init swiper sliders
-   */
-  function initSwiper() {
+  function initSwiper() 
+  {
     document.querySelectorAll(".init-swiper").forEach(function(swiperElement) {
       let config = JSON.parse(
         swiperElement.querySelector(".swiper-config").innerHTML.trim()
@@ -153,7 +126,8 @@
 
       if (swiperElement.classList.contains("swiper-tab")) {
         initSwiperWithCustomPagination(swiperElement, config);
-      } else {
+      } else 
+      {
         new Swiper(swiperElement, config);
       }
     });
@@ -161,16 +135,11 @@
 
   window.addEventListener("load", initSwiper);
 
-  /**
-   * Initiate glightbox
-   */
-  const glightbox = GLightbox({
+  const glightbox = GLightbox(
+  {
     selector: '.glightbox'
   });
 
-  /**
-   * Init isotope layout and filters
-   */
   document.querySelectorAll('.isotope-layout').forEach(function(isotopeItem) {
     let layout = isotopeItem.getAttribute('data-layout') ?? 'masonry';
     let filter = isotopeItem.getAttribute('data-default-filter') ?? '*';

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mano CV - Pažanga</title>
+  <meta name="author" content="Danguolė Parachnevičiūtė">
+  <meta name="description" content="Danguolė Parachnevičiūtė CV puslapis">
+  <meta name="keywords" content="CV, programuotoja, web kūrėja">
+
+  <link href="assets/img/icon.png" rel="icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+
+<body class="progress-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Danguolė</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Pagrindinis</a></li>
+          <li><a href="about.html">Apie</a></li>
+          <li><a href="resume.html">Patirtis</a></li>
+          <li><a href="services.html">Paslaugos</a></li>
+          <li><a href="portfolio.html">Atlikti darbai</a></li>
+          <li><a href="progress.html" class="active">Pažanga</a></li>
+          <li><a href="contact.html">Kontaktai</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>Pažanga</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Pagrindinis</a></li>
+            <li class="current">Pažanga</li>
+          </ol>
+        </div>
+      </nav>
+    </div>
+
+    <section id="skill-module" class="skill-module section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="module-card player-card">
+              <img id="avatar-img" class="player-avatar" src="assets/img/avatar-lygis-1.svg" alt="Vartotojo ikonėlė" width="150" height="150">
+              <div class="player-rank" id="rank-value">Pradedantysis</div>
+              <div class="player-level">Lygis <span id="level-value">1</span></div>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+            <div class="module-card">
+              <h3>Patirties taškai</h3>
+              <p class="xp-total"><span id="xp-total">0</span> XP</p>
+
+              <div class="xp-bar" id="xp-bar" role="progressbar" aria-label="Progresas iki kito lygio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="xp-bar-fill" id="xp-bar-fill"></div>
+              </div>
+              <p class="xp-progress-text" id="xp-progress-text"></p>
+
+              <div class="stat-grid">
+                <div class="stat-tile">
+                  <div class="stat-value" id="stat-total">0</div>
+                  <div class="stat-label">Iš viso įgūdžių</div>
+                </div>
+                <div class="stat-tile">
+                  <div class="stat-value" id="stat-done">0</div>
+                  <div class="stat-label">Atlikta įgūdžių</div>
+                </div>
+                <div class="stat-tile">
+                  <div class="stat-value" id="stat-percent">0%</div>
+                  <div class="stat-label">Atlikta procentais</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="row gy-4 mt-2" id="skill-board">
+
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="kanban-column" data-status="Planuojama">
+              <h3>Planuojama <span class="kanban-count">0</span></h3>
+              <div class="kanban-cards"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="kanban-column" data-status="Mokomasi">
+              <h3>Mokomasi <span class="kanban-count">0</span></h3>
+              <div class="kanban-cards"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="kanban-column" data-status="Atlikta">
+              <h3>Atlikta <span class="kanban-count">0</span></h3>
+              <div class="kanban-cards"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-5" data-aos="fade-up">
+          <h3 class="mb-3">Pasiekimai</h3>
+          <div class="row gy-3" id="achievements-list"></div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <h3 class="sitename">Danguolė</h3>
+      <p>Danguolė Parachnevičiūtė – web programuotoja.</p>
+      <div class="social-links d-flex justify-content-center">
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-skype"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="container">
+        <div class="copyright">
+          <span>Copyright</span> <strong class="px-1 sitename">Danguolė</strong> <span>Visos teisės saugomos</span>
+        </div>
+        <div class="credits">
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+  <script src="assets/js/progress.js"></script>
+
+</body>
+
+</html>
