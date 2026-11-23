@@ -1,0 +1,308 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap");
+
+:root {
+  --bg: #050c18;
+  --panel: #0b1822;
+  --green: #88b888;
+  --green-light: #b5e0b5;
+  --green-dim: #3d6b4f;
+
+  --default-font: "Nunito", sans-serif;
+  --heading-font: "Montserrat", sans-serif;
+
+  --background-color: var(--bg);
+  --default-color: #a8cfae;
+  --heading-color: var(--green-light);
+  --accent-color: var(--green);
+  --surface-color: var(--panel);
+  --contrast-color: #050c18;
+
+  --nav-color: var(--green);
+  --nav-hover-color: var(--green-light);
+  --nav-mobile-background-color: var(--panel);
+  --nav-dropdown-background-color: var(--panel);
+  --nav-dropdown-color: var(--green);
+  --nav-dropdown-hover-color: var(--green-light);
+}
+
+.dark-background,
+.light-background {
+  --background-color: var(--bg);
+  --default-color: #a8cfae;
+  --heading-color: var(--green-light);
+  --surface-color: var(--panel);
+  --contrast-color: #050c18;
+}
+
+::selection {
+  background: var(--green);
+  color: var(--bg);
+}
+
+body {
+  font-family: var(--default-font);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  line-height: 1.25;
+  margin-bottom: 0.6em;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba(136, 184, 136, 0.5);
+}
+
+h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--accent-color);
+  text-shadow: 0 0 8px rgba(136, 184, 136, 0.4);
+}
+
+h3 {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+h4 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--accent-color);
+}
+
+h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+h6 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+  margin-bottom: 1.1em;
+}
+
+.btn,
+.contact .php-email-form button[type="submit"] {
+  display: inline-block;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border: 2px solid var(--accent-color);
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover,
+.contact .php-email-form button[type="submit"]:hover {
+  background: transparent;
+  color: var(--accent-color);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+
+.btn:active,
+.contact .php-email-form button[type="submit"]:active {
+  transform: scale(0.97);
+  box-shadow: none;
+}
+
+main p a,
+main li a {
+  color: var(--accent-color);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+main p a:hover,
+main li a:hover {
+  color: var(--green-light);
+  border-bottom-color: var(--accent-color);
+}
+
+.about,
+.resume,
+.portfolio {
+  padding: 80px 0;
+}
+
+.resume .resume-item,
+.portfolio-content {
+  background-color: var(--panel);
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  border: 1px solid var(--green-dim);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.resume .resume-item::before {
+  display: none;
+}
+
+.resume .resume-item:last-child {
+  padding-bottom: 20px;
+}
+
+.header {
+  background-color: var(--bg);
+  border-bottom: 3px solid var(--accent-color);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
+  padding: 14px 0;
+}
+
+@media (min-width: 1200px) {
+  .navmenu a {
+    border-radius: 20px;
+    padding: 8px 18px;
+    transition: background 0.3s ease;
+  }
+
+  .navmenu li:last-child a {
+    padding-right: 18px;
+  }
+
+  .navmenu a:hover,
+  .navmenu .active {
+    background: rgba(136, 184, 136, 0.15);
+  }
+}
+
+.services .service-item {
+  background-color: var(--panel);
+  border: 1px solid var(--green-dim);
+  border-top: 4px solid var(--accent-color);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  padding: 35px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services .service-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+}
+
+.services ul,
+.services ol {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 1rem;
+}
+
+.services ul > li {
+  position: relative;
+  padding: 8px 0 8px 32px;
+  border-bottom: 1px dashed var(--green-dim);
+}
+
+.services ul > li::before {
+  content: ">";
+  position: absolute;
+  left: 8px;
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+.services ol {
+  counter-reset: etapas;
+}
+
+.services ol > li {
+  counter-increment: etapas;
+  position: relative;
+  padding: 10px 0 10px 50px;
+}
+
+.services ol > li::before {
+  content: counter(etapas);
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  font-family: var(--heading-font);
+  font-weight: 700;
+}
+
+.services ol ul {
+  margin: 8px 0 0 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--green-dim);
+}
+
+.services ol ul > li {
+  padding: 4px 0 4px 24px;
+  font-size: 0.95rem;
+  font-style: italic;
+  border-bottom: none;
+}
+
+.services ol ul > li::before {
+  content: "–";
+  left: 4px;
+  color: var(--green-light);
+}
+
+.services .services-table {
+  --bs-table-border-color: var(--green-dim);
+  border-color: var(--green-dim);
+}
+
+.services .services-table > :not(caption) > * > * {
+  box-shadow: none;
+}
+
+.services .services-table th,
+.services .services-table td {
+  padding: 14px 18px;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--default-color);
+}
+
+.services .services-table thead th {
+  background-color: #123524;
+  color: var(--green-light);
+  font-family: var(--heading-font);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-bottom: 3px solid var(--accent-color);
+}
+
+.services .services-table tbody tr:nth-child(odd) > * {
+  background-color: var(--panel);
+}
+
+.services .services-table tbody tr:nth-child(even) > * {
+  background-color: #0f2431;
+}
+
+.services .services-table tbody tr:hover > * {
+  background-color: rgba(136, 184, 136, 0.2);
+  color: var(--green-light);
+}
