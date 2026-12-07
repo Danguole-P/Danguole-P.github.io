@@ -122,6 +122,14 @@
 
     input.addEventListener("input", function (event) 
     {
+      if (id === "vardas" || id === "pavarde")
+        {
+          input.value = input.value.replace(/[^\p{L}]/gu, "");
+        }
+        if (id.startsWith("klausimas") && input.value !== "" && validateRating(input.value) !== "")
+          {
+            input.value = "";
+          }
       if (id === "telefonas") 
       {
         const deleting = Boolean(event.inputType) && event.inputType.indexOf("delete") === 0;

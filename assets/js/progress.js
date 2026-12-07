@@ -29,7 +29,8 @@
     { id: 5, name: "Bootstrap",               status: "Mokomasi",   xp: 30 },
     { id: 6, name: "Adaptyvus dizainas",      status: "Planuojama", xp: 40 },
     { id: 7, name: "DOM manipuliavimas",      status: "Planuojama", xp: 60 },
-    { id: 8, name: "Svetainės prieinamumas",  status: "Planuojama", xp: 40 }
+    { id: 8, name: "Svetainės prieinamumas",  status: "Planuojama", xp: 40 },
+    { id: 9, name: "Investavimo pagrindai",   status: "Planuojama", xp: 20 }
   ];
 
   const LEVELS = 
