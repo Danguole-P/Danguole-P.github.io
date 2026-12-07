@@ -392,9 +392,9 @@ main li a:focus-visible
   display: inline-block;
 }
 
-.social-links a:hover i 
+.social-links a i 
 {
-  animation: ikonele-sokinejimas 0.8s ease-in-out;
+  animation: ikonele-sokinejimas 1.5s ease-in-out infinite;
 }
 
 @keyframes krovimo-sukimasis 
